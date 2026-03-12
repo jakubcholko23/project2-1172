@@ -1,0 +1,15 @@
+.completed{
+    text-decoration: line-through;
+    text-decoration-color: red;
+}
+
+li{
+    margin:10px;
+}
+body{
+    background-color: lightblue;
+}
+h2{
+    color:brown;
+    text-align:center;
+}
